@@ -3,7 +3,7 @@
 5:"$Sreact.suspense"
 6:I[8513,["690","static/chunks/690-be73182eeb66a0ef.js","327","static/chunks/327-2e4e5a8867d78179.js","296","static/chunks/296-0cd41e2c267b0c13.js","185","static/chunks/app/layout-54a7b446621c2494.js"],"AdSenseScript"]
 7:I[2713,["690","static/chunks/690-be73182eeb66a0ef.js","327","static/chunks/327-2e4e5a8867d78179.js","296","static/chunks/296-0cd41e2c267b0c13.js","185","static/chunks/app/layout-54a7b446621c2494.js"],"GoogleConsentScript"]
-8:I[385,["690","static/chunks/690-be73182eeb66a0ef.js","346","static/chunks/app/updates/page-137bca27fc06ef97.js"],""]
+8:I[385,["690","static/chunks/690-be73182eeb66a0ef.js","346","static/chunks/app/updates/page-bc1d100cb5855d20.js"],""]
 9:I[1593,["690","static/chunks/690-be73182eeb66a0ef.js","327","static/chunks/327-2e4e5a8867d78179.js","296","static/chunks/296-0cd41e2c267b0c13.js","185","static/chunks/app/layout-54a7b446621c2494.js"],"ThemeToggle"]
 a:I[4718,["690","static/chunks/690-be73182eeb66a0ef.js","327","static/chunks/327-2e4e5a8867d78179.js","296","static/chunks/296-0cd41e2c267b0c13.js","185","static/chunks/app/layout-54a7b446621c2494.js"],"AdFitBanner"]
 b:I[5949,["690","static/chunks/690-be73182eeb66a0ef.js","327","static/chunks/327-2e4e5a8867d78179.js","296","static/chunks/296-0cd41e2c267b0c13.js","185","static/chunks/app/layout-54a7b446621c2494.js"],"RecentAssessments"]
